@@ -1,6 +1,5 @@
 # 去广告插件合集
-
-镜像自杏九（xingjiu29）的去广告插件仓库，共36个插件，含 Loon（.plugin）、Surge（.sgmodule）、Quantumult X（.snippet）格式。脚本链接已改指向本仓库；图标仍引用原仓库。
+去广告插件仓库，共36个插件，含 Loon（.plugin）、Surge（.sgmodule）、Quantumult X（.snippet）格式。脚本链接已改指向本仓库；图标仍引用原仓库。
 
 | 插件 | 文件夹 | Quantumult X |
 |---|---|---|
