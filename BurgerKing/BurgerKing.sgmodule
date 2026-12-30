@@ -1,8 +1,5 @@
 #!name=汉堡王中国去广告
 #!desc=移除弹窗广告、首页顶部轮播、首页国王卡推广横幅、首页热门活动卡片、首页活动浮窗/新人专享券/推广通知条、优惠页顶部推广横幅、点餐页顶部推广横幅与弹窗广告、点餐券包横幅与搜索热词、订单详情页与支付页广告及商城页国王卡横幅
-#!author=杏九
-#!homepage=https://t.me/XinG9102
-#!icon=https://raw.githubusercontent.com/xingjiu29/BurgerKing/main/BurgerKing.png
 #!category=去广告
 
 [URL Rewrite]

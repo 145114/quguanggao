@@ -1,8 +1,5 @@
 #!name=美团外卖去广告
 #!desc=移除开屏广告、首页弹窗/二楼/搜索轮播/角标/信息流广告与运营卡、必点榜横幅、搜索热榜、频道页/闪购页/买药页/神抢手/订单详情页广告与推荐、我的页神券与食安横幅及底部猜你喜欢，并提供底栏神券与我的页模块独立开关
-#!author=杏九
-#!homepage=https://t.me/XinG9102
-#!icon = https://raw.githubusercontent.com/xingjiu29/Meituan-Waimai/main/Meituan%20Waimai.png
 #!arguments=hide_tab_shenquan:true,hide_mine_assets:true,hide_mine_wallet:true,hide_mine_recommend:true,hide_mine_favorite:false,hide_mine_functions:false,hide_mine_services:false
 #!arguments-desc=hide_tab_shenquan:隐藏底栏神券(true/false)\nhide_mine_assets:隐藏我的资产(true/false)\nhide_mine_wallet:隐藏我的钱包(true/false)\nhide_mine_recommend:隐藏我的更多推荐(true/false)\nhide_mine_favorite:隐藏我的收藏(true/false)\nhide_mine_functions:隐藏我的功能(true/false)\nhide_mine_services:隐藏我的服务(true/false)
 

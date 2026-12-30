@@ -1,7 +1,5 @@
 #!name = 希尔顿荣誉客会去广告
 #!desc = 移除开屏广告、弹窗广告、悬浮广告 精简首页/我的页/搜索页
-#!author = 杏九
-#!homepage=https://github.com/145114/quguanggao/tree/main/Hilton
 #!tag = 去广告
 
 ^https:\/\/digital\.hilton\.com\.cn\/app-middleware\/graphql\?.*type=(splashAd|promotionSlots|homeLayoutConfig|queryNewHotels|MemberZone|getPopularCities|hotel)(&|$) url script-response-body https://raw.githubusercontent.com/145114/quguanggao/main/Hilton/Hilton.js

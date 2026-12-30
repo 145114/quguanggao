@@ -1,5 +1,6 @@
 # 去广告插件合集
-去广告插件仓库，共36个插件，含 Loon（.plugin）、Surge（.sgmodule）、Quantumult X（.snippet）格式。脚本链接已改指向本仓库；图标仍引用原仓库。
+
+去广告插件合集，共36个插件，含 Loon（.plugin）、Surge（.sgmodule）、Quantumult X（.snippet）格式。
 
 | 插件 | 文件夹 | Quantumult X |
 |---|---|---|
@@ -39,5 +40,4 @@
 | 优酷去广告 | [Youku](./Youku/) | — |
 | 知乎去广告 | [Zhihu](./Zhihu/) | [QX重写](https://raw.githubusercontent.com/145114/quguanggao/main/Zhihu/Zhihu.snippet) |
 | foodpanda去广告 | [foodpanda](./foodpanda/) | — |
-
 

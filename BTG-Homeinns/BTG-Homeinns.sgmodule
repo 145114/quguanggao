@@ -1,8 +1,5 @@
 #!name=首旅如家去广告
 #!desc=移除弹窗广告 移除如盒商城弹窗、首页顶部营销轮播、腰部跨界推广横幅、酒店列表榜单插卡、酒店详情周边软广/房型横幅、我的页生活卡广告与下拉二楼及第三方统计埋点
-#!author=杏九
-#!homepage=https://t.me/XinG9102
-#!icon=https://raw.githubusercontent.com/xingjiu29/BTG-Homeinns/main/BTG%20Homeinns.jpg
 #!arguments=homeServices:true,homeMemberRights:true,homeNewUserGift:true,homeSaleRecommend:true,homeCommunity:true,homeFranchise:true,homeBrandHall:true,homeBrandEndorsement:true,minePrivilege:true,mineRainbowBean:true,mineRuheShop:true,mineMemberActivity:true,detailMoreHotels:true
 #!arguments-desc=homeServices: 隐藏首页金刚位\nhomeMemberRights: 隐藏首页如会员权益\nhomeNewUserGift: 隐藏首页新人礼包\nhomeSaleRecommend: 隐藏首页优惠推荐\nhomeCommunity: 隐藏首页旅行研究所\nhomeFranchise: 隐藏首页加盟合作\nhomeBrandHall: 隐藏首页品牌馆\nhomeBrandEndorsement: 隐藏首页低价保证与反馈\nminePrivilege: 隐藏我的页专属特权\nmineRainbowBean: 隐藏我的页彩虹如愿豆\nmineRuheShop: 隐藏我的页如盒商城\nmineMemberActivity: 隐藏我的页及详情页会员活动\ndetailMoreHotels: 隐藏酒店详情页更多酒店
 

@@ -1,9 +1,6 @@
 #!name = 麦当劳去广告
 #!desc = 移除开屏广告
-#!author = 杏九
-#!homepage = https://t.me/XinG9102
 #!tag = 去广告
-#!icon = https://raw.githubusercontent.com/xingjiu29/McDonalds/main/McDonalds.jpg
 #!loon_version = 3.5.3(1014)
 
 [Script]

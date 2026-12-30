@@ -1,7 +1,5 @@
 #!name = 锦江荟去广告
 #!desc = 移除锦江荟开屏广告、弹窗广告、精简首页 精简我的页
-#!author = 杏九
-#!homepage = https://github.com/145114/quguanggao/tree/main/Jin-Jiang-Hotels
 #!tag = 去广告
 
 ^https:\/\/hwy-gapi\.bestwehotel\.com\/(message\/adLabel\/v2\/getAdList|message\/alert|cli\/app\/frame\/v1\/(flist|fdetail))(\?.*)?$ url script-response-body https://raw.githubusercontent.com/145114/quguanggao/main/Jin-Jiang-Hotels/Jin%20Jiang%20Hotels.js

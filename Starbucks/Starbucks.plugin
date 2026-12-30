@@ -1,9 +1,6 @@
 #!name = 星巴克中国去广告
 #!desc = 移除开屏广告、弹窗广告 精简首页 精简我的页 移除咖快/专星送顶部横幅
-#!author = 杏九
-#!homepage = https://t.me/XinG9102
 #!tag = 去广告
-#!icon= https://raw.githubusercontent.com/xingjiu29/Starbucks/main/Starbucks.png
 #!loon_version = 3.5.3(1014)
 
 [Script]
