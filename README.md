@@ -40,4 +40,4 @@
 | 知乎去广告 | [Zhihu](./Zhihu/) | [QX重写](https://raw.githubusercontent.com/145114/quguanggao/main/Zhihu/Zhihu.snippet) |
 | foodpanda去广告 | [foodpanda](./foodpanda/) | — |
 
-原作者：杏九 https://t.me/XinG9102
+
