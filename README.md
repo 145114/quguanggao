@@ -1,6 +1,6 @@
 # 去广告插件合集
 
-去广告插件合集，共36个插件，含 Loon（.plugin）、Surge（.sgmodule）、Quantumult X（.snippet）格式。
+去广告插件合集，共37个插件，含 Loon（.plugin）、Surge（.sgmodule）、Quantumult X（.snippet）格式。
 
 | 插件 | 文件夹 | Quantumult X |
 |---|---|---|
@@ -10,6 +10,7 @@
 | 首旅如家去广告 | [BTG-Homeinns](./BTG-Homeinns/) | [QX重写](https://raw.githubusercontent.com/145114/quguanggao/main/BTG-Homeinns/BTG-Homeinns.snippet) |
 | 百度地图去广告 | [BaiduMap](./BaiduMap/) | [QX重写](https://raw.githubusercontent.com/145114/quguanggao/main/BaiduMap/BaiduMap.snippet) |
 | 汉堡王中国去广告 | [BurgerKing](./BurgerKing/) | [QX重写](https://raw.githubusercontent.com/145114/quguanggao/main/BurgerKing/BurgerKing.snippet) |
+| 神州租车去广告 | [CAR-Inc](./CAR-Inc/) | [QX重写](https://raw.githubusercontent.com/145114/quguanggao/main/CAR-Inc/CAR%20Inc.snippet) |
 | 霸王茶姬去广告 | [CHAGEE](./CHAGEE/) | [QX重写](https://raw.githubusercontent.com/145114/quguanggao/main/CHAGEE/CHAGEE.snippet) |
 | 菜鸟去广告 | [Cainiao](./Cainiao/) | — |
 | 大麦去广告 | [Damai](./Damai/) | — |
