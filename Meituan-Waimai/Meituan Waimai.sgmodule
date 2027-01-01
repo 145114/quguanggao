@@ -4,12 +4,12 @@
 #!arguments-desc=hide_tab_shenquan:隐藏底栏神券(true/false)\nhide_mine_assets:隐藏我的资产(true/false)\nhide_mine_wallet:隐藏我的钱包(true/false)\nhide_mine_recommend:隐藏我的更多推荐(true/false)\nhide_mine_favorite:隐藏我的收藏(true/false)\nhide_mine_functions:隐藏我的功能(true/false)\nhide_mine_services:隐藏我的服务(true/false)
 
 [Rule]
-DOMAIN, mads.meituan.com, REJECT
-DOMAIN, shark.dianping.com, REJECT
-DOMAIN, shark-wm.meituan.com, REJECT
-DOMAIN, shark-wm.sankuai.com, REJECT
-DOMAIN, shark-mt.meituan.com, REJECT
-DOMAIN, shark-default.meituan.com, REJECT
+DOMAIN, mads.meituan.com, REJECT-DICT
+DOMAIN, shark.dianping.com, REJECT-DICT
+DOMAIN, shark-wm.meituan.com, REJECT-DICT
+DOMAIN, shark-wm.sankuai.com, REJECT-DICT
+DOMAIN, shark-mt.meituan.com, REJECT-DICT
+DOMAIN, shark-default.meituan.com, REJECT-DICT
 DOMAIN, mquic-mt.meituan.com, REJECT
 DOMAIN, mquic-default.meituan.com, REJECT
 AND,((DOMAIN-SUFFIX,meituan.com),(DOMAIN-KEYWORD,mquic-)),REJECT
@@ -17,12 +17,12 @@ AND,((DOMAIN-SUFFIX,meituan.com),(PROTOCOL,QUIC)),REJECT
 AND,((DOMAIN-SUFFIX,waimai.meituan.com),(PROTOCOL,QUIC)),REJECT
 AND,((DOMAIN,wmapi.meituan.com),(DEST-PORT,443),(NOT,((PROTOCOL,HTTPS)))),REJECT
 AND,((DOMAIN-SUFFIX,waimai.meituan.com),(DEST-PORT,443),(NOT,((PROTOCOL,HTTPS)))),REJECT
-DOMAIN, httpdns.meituan.com, REJECT
-DOMAIN, httpdnsvip.meituan.com, REJECT
-DOMAIN, httpdnsmultiapi.meituan.com, REJECT
-DOMAIN, httpdnsmultiapivip.meituan.com, REJECT
-DOMAIN, dnspod.meituan.httpdns.qcloud.com, REJECT
-DOMAIN, dnspod.meituan.httpdns.start.qcloud.com, REJECT
+DOMAIN, httpdns.meituan.com, REJECT-DICT
+DOMAIN, httpdnsvip.meituan.com, REJECT-DICT
+DOMAIN, httpdnsmultiapi.meituan.com, REJECT-DICT
+DOMAIN, httpdnsmultiapivip.meituan.com, REJECT-DICT
+DOMAIN, dnspod.meituan.httpdns.qcloud.com, REJECT-DICT
+DOMAIN, dnspod.meituan.httpdns.start.qcloud.com, REJECT-DICT
 IP-CIDR, 103.63.160.60/32, REJECT, no-resolve
 IP-CIDR, 103.63.160.61/32, REJECT, no-resolve
 IP-CIDR, 103.63.160.64/32, REJECT, no-resolve
@@ -56,10 +56,10 @@ IP-CIDR6, 2405:1480:1000:3::1e/128, REJECT, no-resolve
 IP-CIDR6, 2405:1480:2000:3::5/128, REJECT, no-resolve
 
 [URL Rewrite]
-^https?:\/\/(?:httpdns|httpdnsvip|httpdnsmultiapi|httpdnsmultiapivip)\.meituan\.com\/ - reject
-^http:\/\/103\.37\.155\.60\/fetch - reject
-^http:\/\/httpdns\.baidubce\.com\/v4\/resolve\?.*account_id=123697 - reject
-^http:\/\/resolvers-cn\.httpdns\.aliyuncs\.com\/185740\/ - reject
+^https?:\/\/(?:httpdns|httpdnsvip|httpdnsmultiapi|httpdnsmultiapivip)\.meituan\.com\/ - reject-dict
+^http:\/\/103\.37\.155\.60\/fetch - reject-dict
+^http:\/\/httpdns\.baidubce\.com\/v4\/resolve\?.*account_id=123697 - reject-dict
+^http:\/\/resolvers-cn\.httpdns\.aliyuncs\.com\/185740\/ - reject-dict
 ^https?:\/\/mads\.meituan\.com\/mtwmadlog - reject-200
 
 [Script]
@@ -71,4 +71,4 @@ IP-CIDR6, 2405:1480:2000:3::5/128, REJECT, no-resolve
 美团外卖神抢手净化 = type=http-response,pattern=^https?:\/\/sqt\.meituan\.com\/(?:s\/gateway\/mweb\/api\/(?:marketingPopup\/takeout|marketingResource\/show)|booking\/api\/marketing\/rewardBanner)(?:\?|$),script-path=https://raw.githubusercontent.com/145114/quguanggao/main/Meituan-Waimai/Meituan%20Waimai.js,requires-body=true,max-size=-1
 
 [MITM]
-hostname = %APPEND% portal-portm.meituan.com, h.meituan.com, wmapi.meituan.com, scapi.waimai.meituan.com, hcapi.waimai.meituan.com, i.waimai.meituan.com, sqt.meituan.com, mads.meituan.com, httpdns.meituan.com, httpdnsvip.meituan.com, httpdnsmultiapi.meituan.com, httpdnsmultiapivip.meituan.com
+hostname = %APPEND% portal-portm.meituan.com, h.meituan.com, wmapi.meituan.com, scapi.waimai.meituan.com, hcapi.waimai.meituan.com, i.waimai.meituan.com, sqt.meituan.com
