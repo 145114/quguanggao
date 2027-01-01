@@ -1,6 +1,6 @@
 # 去广告插件合集
 
-去广告插件合集，共37个插件，含 Loon（.plugin）、Surge（.sgmodule）、Quantumult X（.snippet）格式。
+去广告插件合集，共38个插件，含 Loon（.plugin）、Surge（.sgmodule）、Quantumult X（.snippet）格式。
 
 | 插件 | 文件夹 | Quantumult X |
 |---|---|---|
@@ -32,6 +32,7 @@
 | 得物去广告 | [Poizon](./Poizon/) | — |
 | 大润发优鲜去广告 | [RT-MART](./RT-MART/) | [QX重写](https://raw.githubusercontent.com/145114/quguanggao/main/RT-MART/RT-MART.snippet) |
 | 山姆去广告 | [SamsClub](./SamsClub/) | — |
+| 三联中读去广告 | [Sanlian](./Sanlian/) | [QX重写](https://raw.githubusercontent.com/145114/quguanggao/main/Sanlian/SanlianPure.qx.conf) |
 | 星巴克中国去广告 | [Starbucks](./Starbucks/) | — |
 | 淘宝去广告 | [Taobao](./Taobao/) | — |
 | 天猫去广告 | [Tmall](./Tmall/) | — |

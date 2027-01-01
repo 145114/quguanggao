@@ -1,0 +1,34 @@
+#!name=三联中读去广告
+#!desc=v13：支持三联中读 10.8.9。修复：去广告设置开关保存读取失效与搜索框双十二推广词；优化：拦截会员页立即开通跳转结算台与内购弹窗。自定义：底栏第 2 格「设置」。
+#!category=Surge去广告
+#!date=2026-12-27
+
+[Rule]
+DOMAIN-SUFFIX,growingio.com,REJECT-NO-DROP
+DOMAIN,sysdk.cl2009.com,REJECT-NO-DROP
+DOMAIN,sylogs.cl2009.com,REJECT-NO-DROP
+DOMAIN,api.ipify.org,REJECT-NO-DROP
+DOMAIN-SUFFIX,lifeweek.com.cn,DIRECT
+DOMAIN-SUFFIX,zdline.cn,DIRECT
+DOMAIN,zhongdu.oss-cn-beijing.aliyuncs.com,DIRECT
+
+[Rewrite]
+^https?:\/\/apis\.lifeweek\.com\.cn\/+api\/vipHomepage\/get7DayCardInfo(?:\?|$) mock-response-body data-type=json data="{\"model\":{\"surplusCount\":0,\"orderCount\":0,\"orderId\":0},\"extraInfoMap\":{},\"resultCode\":\"SUCCESS\",\"resultMsg\":\"操作成功！\",\"resultId\":null,\"success\":true,\"redirectUrl\":null,\"resultCodeBean\":\"SUCCESS\",\"pickParams\":{}}" status-code=200
+^https?:\/\/apis\.lifeweek\.com\.cn\/+vip\/loadVipStateV50700\.do(?:\?|$) mock-response-body data-type=json data="{\"model\":{\"saveVip\":0.0,\"vipList\":[],\"balance\":0.0,\"price\":0.0,\"discount\":0.0,\"isFirst\":false,\"vipType\":0},\"extraInfoMap\":{},\"resultCode\":\"SUCCESS\",\"resultMsg\":\"操作成功！\",\"resultId\":null,\"success\":true,\"redirectUrl\":null,\"resultCodeBean\":\"SUCCESS\",\"pickParams\":{}}" status-code=200
+^https?:\/\/apis\.lifeweek\.com\.cn\/+vip\/magazineInfo(?:\?|$) mock-response-body data-type=json data="{\"model\":{\"saveVip\":0.0,\"vipList\":[],\"price\":0.0},\"extraInfoMap\":{},\"resultCode\":\"SUCCESS\",\"resultMsg\":\"操作成功！\",\"resultId\":null,\"success\":true,\"redirectUrl\":null,\"resultCodeBean\":\"SUCCESS\",\"pickParams\":{}}" status-code=200
+^https?:\/\/apis\.lifeweek\.com\.cn\/+api\/pay\/(?:info|pay)(?:\?|$) mock-response-body data-type=json data="{\"model\":null,\"extraInfoMap\":{},\"resultCode\":\"FAIL\",\"resultMsg\":\"已屏蔽开通跳转\",\"resultId\":null,\"success\":false,\"redirectUrl\":null,\"resultCodeBean\":\"FAIL\",\"pickParams\":{}}" status-code=200
+^https?:\/\/apis\.lifeweek\.com\.cn\/+user\/studyTogether(?:\?|$) mock-response-body data-type=json data="{\"model\":{\"zhuanlanPlanClock\":null,\"vipClock\":null,\"courseClock\":null,\"campClock\":null,\"clockList\":[]},\"extraInfoMap\":{},\"resultCode\":\"SUCCESS\",\"resultMsg\":\"操作成功！\",\"resultId\":null,\"success\":true,\"redirectUrl\":null,\"resultCodeBean\":\"SUCCESS\",\"pickParams\":{}}" status-code=200
+^https?:\/\/apis\.lifeweek\.com\.cn\/+user\/dialogs(?:\?|$) mock-response-body data-type=json data="{\"model\":[],\"extraInfoMap\":{},\"resultCode\":\"SUCCESS\",\"resultMsg\":\"操作成功！\",\"success\":true}" status-code=200
+^https?:\/\/apis\.lifeweek\.com\.cn\/+(?:vip\/loadRenewGlobal|vip\/loadRenewCard|zhuanlan\/getSellCoursePackage)(?:\?|$) mock-response-body data-type=json data="{\"model\":{},\"extraInfoMap\":{},\"resultCode\":\"SUCCESS\",\"resultMsg\":\"操作成功！\",\"success\":true}" status-code=200
+^https?:\/\/apis\.lifeweek\.com\.cn\/+index\/receiveExperienceVip(?:\?|$) mock-response-body data-type=json data="{\"model\":{\"receiveFailMes\":\"\",\"receiveResult\":false},\"extraInfoMap\":{},\"resultCode\":\"SUCCESS\",\"resultMsg\":\"操作成功！\",\"success\":true}" status-code=200
+^https?:\/\/apis\.lifeweek\.com\.cn\/+api\/coupon\/lq(?:\?|$) mock-response-body data-type=json data="{\"model\":false,\"extraInfoMap\":{},\"resultCode\":\"SUCCESS\",\"resultMsg\":\"操作成功！\",\"success\":true}" status-code=200
+^https?:\/\/apis\.lifeweek\.com\.cn\/+api\/intelligentRecommendationController\/getYouzanXiaoe(?:\?|$) mock-response-body data-type=json data="{\"model\":{\"youzan\":[],\"xiaoe\":[]},\"extraInfoMap\":{},\"resultCode\":\"SUCCESS\",\"resultMsg\":\"操作成功！\",\"success\":true}" status-code=200
+^https?:\/\/apputentnp99646\.h5\.(?:xiaoeknow|xet\.pomoho)\.com\/xe\.more-terminal\.h5\.no-login\/get\.xiaoe\.domain\/ mock-response-body data-type=json data="{\"code\":0,\"msg\":\"ok\",\"data\":{}}" status-code=200
+
+[Script]
+http-request ^https?:\/\/(?:apis\.lifeweek\.com\.cn\/+(?:navigation\/bottom\/search(?:\?|$)|slpure\/)|ny\.zdline\.cn\/slpure\/|apputentnp99646\.h5\.(?:xiaoeknow|xet\.pomoho)\.com\/(?:(?:\?|#|$)|slpure\/)) script-path=https://raw.githubusercontent.com/145114/quguanggao/main/Sanlian/SanlianPure.v13.js,tag=SanlianPure-Settings,requires-body=false,timeout=10
+http-request ^https?:\/\/apis\.lifeweek\.com\.cn\/+user\/(?:recentStudy|myStatistics|(?:del|remove|clean|cancel)\w*Study\w*)(?:\.do)?(?:\?(?!.*_slprewarm=1)|$) script-path=https://raw.githubusercontent.com/145114/quguanggao/main/Sanlian/SanlianPure.v13.js,tag=SanlianPure-StudyFast,requires-body=true,timeout=8
+http-response ^https?:\/\/(?:apis\.lifeweek\.com\.cn\/+(?:vip\/(?:loadMyVipV2|loadMyVipV3)|index\/home\.do|user\/newindex\.do|user\/(?:myStatistics|recentStudy|registerChannel)|navigation\/bottom\/search|api\/(?:baseConfig\/getIosNewConfig|vipHomepage(?:\/getVipRights)?|cueWord\/(?:cueWordList|recommend)|informationFlow\/V1|NewHomepage\/magazine|magazine\/(?:V1|detail|chapterList|getMagazinePastJournalList)|intelligentRecommendationController\/getArticleDetailRecommend|article\/magazineArticleDetail)|zhuanlan\/zhuanlanV50305\.do)|ny\.zdline\.cn\/app\/scribePosition)(?:\?(?!.*_slprewarm=1)|$) script-path=https://raw.githubusercontent.com/145114/quguanggao/main/Sanlian/SanlianPure.v13.js,tag=SanlianPure-Core,requires-body=true,timeout=10
+
+[MitM]
+hostname = apis.lifeweek.com.cn, ny.zdline.cn, apputentnp99646.h5.xiaoeknow.com, apputentnp99646.h5.xet.pomoho.com
